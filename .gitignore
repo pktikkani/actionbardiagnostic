@@ -1,0 +1,35 @@
+## .NET Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## User-specific files
+*.userprefs
+*.suo
+
+## Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## Visual Studio cache/options directory
+.vs/
+.vscode/
+
+## NuGet Packages
+*.nupkg
+packages/
